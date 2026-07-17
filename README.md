@@ -8,6 +8,8 @@ The search database consists of:
 * **87 images** from the Unsplash API (providing scene and environment diversity).
 * **Custom images** for edge-case validation.
 
+The full dataset of images is stored on Google Drive and can be downloaded [here](https://drive.google.com/drive/folders/1VH7xYAOYYp9Qi0Zk9BGPr-HrnkQ1Bm4y?usp=sharing).
+
 ---
 
 ## The 4-Stage Retrieval Cascade
