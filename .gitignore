@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data & artifacts (regenerate via indexer, don't commit)
+data/images/*
+!data/images/.gitkeep
+data/index/*
+!data/index/.gitkeep
+*.parquet
+eval_results.json
+
+# Env
+.env
+venv/
+.venv/
