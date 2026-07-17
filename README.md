@@ -55,7 +55,6 @@ For every image in the dataset, the indexer computes the following metadata once
 * [retriever/](retriever/): Multi-stage query parser, search, and reranking (Part B).
 * [eval/](eval/): Baseline comparison and evaluation scripts.
 * [fashion_retrieval_colab.ipynb](fashion_retrieval_colab.ipynb): Complete end-to-end runnable notebook.
-* [PRD_Multimodal_Fashion_Retrieval.md](PRD_Multimodal_Fashion_Retrieval.md): Detailed product requirements and design rationale.
 
 ---
 
